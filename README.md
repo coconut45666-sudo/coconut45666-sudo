@@ -8,13 +8,13 @@ Hi, I’m **Coconut**. I make Mac apps and AI agent skills. I’ll happily let a
 
 ### One photo, three little annoyances
 
-<img src="art/island.svg" width="24" alt=""> **[Incognito Island](https://github.com/coconut45666-sudo/IncognitoIsland#readme)** · *I’m sharing my screen.*<br>
+[<img src="art/island.svg" width="24" alt=""> **Incognito Island**](https://github.com/coconut45666-sudo/IncognitoIsland#incognito-island) · *I’m sharing my screen.*<br>
 I want my slides in Finder’s Recents, but I’d rather keep `Coast.jpg` out. Drag it to the Mac’s notch. It still opens from its usual folder.
 
-<img src="art/timestop.svg" width="24" alt=""> **[TimeStop](https://github.com/coconut45666-sudo/MY-AI-Skills/tree/main/timestop#readme)** · *I’m still deciding.*<br>
+[<img src="art/timestop.svg" width="24" alt=""> **TimeStop**](https://github.com/coconut45666-sudo/MY-AI-Skills/tree/main/timestop#readme) · *I’m still deciding.*<br>
 Why ask me to pick a layout if the page is already half built? TimeStop gets my agent to ask for the layout and title together, then wait for my reply.
 
-<img src="art/anchor.svg" width="24" alt=""> **[Anchor](https://github.com/coconut45666-sudo/MY-AI-Skills/tree/main/anchor#readme)** · *“It opens for me.”*<br>
+[<img src="art/anchor.svg" width="24" alt=""> **Anchor**](https://github.com/coconut45666-sudo/MY-AI-Skills/tree/main/anchor#readme) · *“It opens for me.”*<br>
 My friend gets a login screen. Anchor helps my agent publish through an available host and check the actual photo as a signed-out visitor.
 
 <details>

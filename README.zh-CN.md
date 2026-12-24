@@ -8,13 +8,13 @@
 
 ### 一张照片，三个小麻烦
 
-<img src="art/island.svg" width="24" alt=""> **[无痕岛](https://github.com/coconut45666-sudo/IncognitoIsland/blob/main/README.zh-CN.md)** · *开会，共享屏幕。*<br>
+[<img src="art/island.svg" width="24" alt=""> **无痕岛**](https://github.com/coconut45666-sudo/IncognitoIsland/blob/main/README.zh-CN.md) · *开会，共享屏幕。*<br>
 我想在访达的「最近使用」里找幻灯片，又不想让同事先看见 `Coast.jpg`。把照片拖上 Mac 的刘海，原来的文件夹里照样能打开它。
 
-<img src="art/timestop.svg" width="24" alt=""> **[时停](https://github.com/coconut45666-sudo/MY-AI-Skills/blob/main/timestop/README.zh-CN.md)** · *等一下，我还没选好。*<br>
+[<img src="art/timestop.svg" width="24" alt=""> **时停**](https://github.com/coconut45666-sudo/MY-AI-Skills/blob/main/timestop/README.zh-CN.md) · *等一下，我还没选好。*<br>
 AI 问我相册想用什么布局。我还在想，它已经做了半页。时停让它一次问完布局和标题，等我答齐再继续。
 
-<img src="art/anchor.svg" width="24" alt=""> **[Anchor](https://github.com/coconut45666-sudo/MY-AI-Skills/blob/main/anchor/README.zh-CN.md)** · *“我这边明明能打开啊。”*<br>
+[<img src="art/anchor.svg" width="24" alt=""> **Anchor**](https://github.com/coconut45666-sudo/MY-AI-Skills/blob/main/anchor/README.zh-CN.md) · *“我这边明明能打开啊。”*<br>
 朋友发来一张登录页截图。Anchor 帮 AI 找到可用的托管服务，发布后再以未登录访客的身份检查照片能不能加载。
 
 <details>
