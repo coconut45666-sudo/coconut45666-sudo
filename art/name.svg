@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 130" width="640" height="130" role="img" aria-labelledby="n">
+  <title id="n">tHE anXIEty</title>
+  <style>
+    .quiet{stroke:#46385d}
+    .loud{stroke:#d95712}
+    @media (prefers-color-scheme:dark){
+      .quiet{stroke:#ddd5f5}
+      .loud{stroke:#ff9348}
+    }
+  </style>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(16 5) skewX(-6)">
+    <g class="quiet" stroke-width="12">
+      <path d="M33 32v46q0 21 24 13M15 50h40"/>
+      <path d="M294 46v47m-1-25c0-32-45-34-45 2 0 31 40 32 45 1"/>
+      <path d="M315 93V46m0 23c0-28 44-36 44-4v28"/>
+      <path d="M540 32v46q0 21 24 13m-39-41h38"/>
+      <path d="m575 46 22 47m22-47-24 52q-8 18-24 15"/>
+    </g>
+    <g class="loud" stroke-width="16">
+      <path d="M81 25v68m51-68v68M81 59h51"/>
+      <path d="M205 25h-48v68h48m-47-35h37"/>
+      <path d="M380 25l50 68m0-68-50 68"/>
+      <path d="M452 25v68"/>
+      <path d="M516 25h-41v68h41m-40-35h30"/>
+    </g>
+  </g>
+</svg>
